@@ -1,0 +1,15 @@
+--- Validation Summary ---
+Total issues: 1158
+By severity:
+  ERROR: 215
+  WARNING: 718
+  HINT: 10
+  INFO: 215
+By validator:
+  nwbinspector: 718
+  bids-validator-deno: 224
+  dandi: 216
+By standard:
+  N/A: 718
+  BIDS: 224
+  DANDI-LAYOUT: 216
