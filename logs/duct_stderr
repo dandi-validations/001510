@@ -1,0 +1,248 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-26 13:36:45,395 [    INFO] Validating 215 files
+2026-12-26 13:36:45,612 [ WARNING] No BIDS reference root provided.
+2026-12-26 13:36:45,613 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-26 13:36:45,659 [    INFO] SUCCESS: All files are BIDS valid and no BIDS-required files are missing.
+2026-12-26 13:36:45,660 [    INFO] No schema path specified, defaulting to the bundled schema, `/opt/dandi-validation/.pixi/envs/default/lib/python3.13/site-packages/bidsschematools/data/schema.json`.
+2026-12-26 13:36:46,418 [    INFO] [1/215] DATA_GUIDE.md: 1 issue
+2026-12-26 13:36:46,470 [    INFO] [2/215] .bidsignore: OK
+2026-12-26 13:36:46,524 [    INFO] [3/215] dataset_description.json: 225 issues
+2026-12-26 13:36:50,493 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-26 13:36:53,072 [    INFO] [4/215] sub-LG592/sub-LG592_ses-20250808_icephys.nwb: 1 issue
+2026-12-26 13:36:58,816 [    INFO] [5/215] sub-LG360/sub-LG360_ses-20230620_icephys.nwb: 1 issue
+2026-12-26 13:37:04,268 [    INFO] [6/215] sub-LG319/sub-LG319_ses-20230216_icephys.nwb: 1 issue
+2026-12-26 13:37:12,003 [    INFO] [7/215] sub-LG610/sub-LG610_ses-20250924_obj-1j3mqzz_ophys.nwb: 6 issues
+2026-12-26 13:37:19,471 [    INFO] [8/215] sub-LG610/sub-LG610_ses-20250921_obj-1fsdj2y_ophys.nwb: 6 issues
+2026-12-26 13:37:26,374 [    INFO] [9/215] sub-LG610/sub-LG610_ses-20250924_obj-1wzntkx_ophys.nwb: 6 issues
+2026-12-26 13:37:33,682 [    INFO] [10/215] sub-LG610/sub-LG610_ses-20250921_obj-3bewtm_ophys.nwb: 6 issues
+2026-12-26 13:37:41,931 [    INFO] [11/215] sub-LG610/sub-LG610_ses-20250924_obj-1912ocz_ophys.nwb: 6 issues
+2026-12-26 13:37:50,119 [    INFO] [12/215] sub-LG610/sub-LG610_ses-20250921_obj-x1hbyt_ophys.nwb: 6 issues
+2026-12-26 13:37:57,471 [    INFO] [13/215] sub-LG610/sub-LG610_ses-20250924_obj-2t57xc_ophys.nwb: 6 issues
+2026-12-26 13:38:05,535 [    INFO] [14/215] sub-LG610/sub-LG610_ses-20250924_obj-1kbx1vx_ophys.nwb: 6 issues
+2026-12-26 13:38:13,299 [    INFO] [15/215] sub-LG610/sub-LG610_ses-20250921_obj-o4rwnh_ophys.nwb: 6 issues
+2026-12-26 13:38:20,509 [    INFO] [16/215] sub-LG610/sub-LG610_ses-20250921_obj-1s428z8_ophys.nwb: 6 issues
+2026-12-26 13:38:34,656 [    INFO] [17/215] sub-LG399/sub-LG399_ses-20230827_icephys.nwb: 1 issue
+2026-12-26 13:38:42,844 [    INFO] [18/215] sub-LG445/sub-LG445_ses-20250324_obj-1g6h9h_ophys.nwb: 5 issues
+2026-12-26 13:38:51,043 [    INFO] [19/215] sub-LG445/sub-LG445_ses-20250328_obj-jow839_ophys.nwb: 5 issues
+2026-12-26 13:38:59,192 [    INFO] [20/215] sub-LG445/sub-LG445_ses-20250328_obj-lge35q_ophys.nwb: 5 issues
+2026-12-26 13:39:07,352 [    INFO] [21/215] sub-LG445/sub-LG445_ses-20250324_obj-1qchzcl_ophys.nwb: 5 issues
+2026-12-26 13:39:15,648 [    INFO] [22/215] sub-LG445/sub-LG445_ses-20250328_obj-10frc0f_ophys.nwb: 5 issues
+2026-12-26 13:39:23,939 [    INFO] [23/215] sub-LG445/sub-LG445_ses-20250328_obj-1ovtmes_ophys.nwb: 5 issues
+2026-12-26 13:39:32,885 [    INFO] [24/215] sub-LG445/sub-LG445_ses-20250324_obj-1oqrffm_ophys.nwb: 5 issues
+2026-12-26 13:39:41,035 [    INFO] [25/215] sub-LG445/sub-LG445_ses-20250328_obj-1l1ceua_ophys.nwb: 5 issues
+2026-12-26 13:39:48,894 [    INFO] [26/215] sub-LG445/sub-LG445_ses-20250324_obj-14a7wc0_ophys.nwb: 5 issues
+2026-12-26 13:39:56,967 [    INFO] [27/215] sub-LG445/sub-LG445_ses-20250324_obj-doz7xd_ophys.nwb: 5 issues
+2026-12-26 13:40:04,020 [    INFO] [28/215] sub-LG512/sub-LG512_ses-20250403_obj-23ltfr_ophys.nwb: 6 issues
+2026-12-26 13:40:11,541 [    INFO] [29/215] sub-LG512/sub-LG512_ses-20250404_obj-sjcs05_ophys.nwb: 6 issues
+2026-12-26 13:40:19,056 [    INFO] [30/215] sub-LG512/sub-LG512_ses-20250403_obj-jcvs2q_ophys.nwb: 6 issues
+2026-12-26 13:40:26,582 [    INFO] [31/215] sub-LG512/sub-LG512_ses-20250404_obj-k71ap_ophys.nwb: 6 issues
+2026-12-26 13:40:33,870 [    INFO] [32/215] sub-LG512/sub-LG512_ses-20250404_obj-12lcb1j_ophys.nwb: 6 issues
+2026-12-26 13:40:41,181 [    INFO] [33/215] sub-LG512/sub-LG512_ses-20250404_obj-1q5m61a_ophys.nwb: 6 issues
+2026-12-26 13:40:48,826 [    INFO] [34/215] sub-LG512/sub-LG512_ses-20250403_obj-12nmwzz_ophys.nwb: 6 issues
+2026-12-26 13:40:56,979 [    INFO] [35/215] sub-LG512/sub-LG512_ses-20250403_obj-14mbian_ophys.nwb: 6 issues
+2026-12-26 13:41:04,228 [    INFO] [36/215] sub-LG512/sub-LG512_ses-20250404_obj-11nho2a_ophys.nwb: 6 issues
+2026-12-26 13:41:11,589 [    INFO] [37/215] sub-LG512/sub-LG512_ses-20250403_obj-1tqm2zs_ophys.nwb: 6 issues
+2026-12-26 13:41:16,475 [    INFO] [38/215] sub-LG590/sub-LG590_ses-20250717_icephys.nwb: 1 issue
+2026-12-26 13:41:18,897 [    INFO] [39/215] sub-LG286/sub-LG286_ses-20230105_icephys.nwb: 1 issue
+2026-12-26 13:41:25,856 [    INFO] [40/215] sub-LG362/sub-LG362_ses-20230621_icephys.nwb: 1 issue
+2026-12-26 13:41:41,157 [    INFO] [41/215] sub-LG639/sub-LG639_ses-20250919_icephys.nwb: 1 issue
+2026-12-26 13:41:48,846 [    INFO] [42/215] sub-LG548/sub-LG548_ses-20250617_obj-1vpyc84_ophys.nwb: 5 issues
+2026-12-26 13:41:57,242 [    INFO] [43/215] sub-LG548/sub-LG548_ses-20250610_obj-7tyxhc_ophys.nwb: 5 issues
+2026-12-26 13:42:05,007 [    INFO] [44/215] sub-LG548/sub-LG548_ses-20250617_obj-1crkbj9_ophys.nwb: 5 issues
+2026-12-26 13:42:13,863 [    INFO] [45/215] sub-LG548/sub-LG548_ses-20250610_obj-1syigss_ophys.nwb: 5 issues
+2026-12-26 13:42:22,299 [    INFO] [46/215] sub-LG548/sub-LG548_ses-20250617_obj-axhugn_ophys.nwb: 5 issues
+2026-12-26 13:42:30,715 [    INFO] [47/215] sub-LG548/sub-LG548_ses-20250617_obj-qrkcih_ophys.nwb: 5 issues
+2026-12-26 13:42:38,514 [    INFO] [48/215] sub-LG548/sub-LG548_ses-20250610_obj-gpb63y_ophys.nwb: 5 issues
+2026-12-26 13:42:46,556 [    INFO] [49/215] sub-LG548/sub-LG548_ses-20250610_obj-106byuq_ophys.nwb: 5 issues
+2026-12-26 13:42:55,646 [    INFO] [50/215] sub-LG548/sub-LG548_ses-20250610_obj-1hdtksl_ophys.nwb: 5 issues
+2026-12-26 13:43:04,572 [    INFO] [51/215] sub-LG548/sub-LG548_ses-20250617_obj-5dtifb_ophys.nwb: 5 issues
+2026-12-26 13:43:12,823 [    INFO] [52/215] sub-LG499/sub-LG499_ses-20250321_obj-dggxi9_ophys.nwb: 5 issues
+2026-12-26 13:43:20,431 [    INFO] [53/215] sub-LG499/sub-LG499_ses-20251214_obj-1yx7sq1_ophys.nwb: 5 issues
+2026-12-26 13:43:28,139 [    INFO] [54/215] sub-LG499/sub-LG499_ses-20251214_obj-17jbbgl_ophys.nwb: 5 issues
+2026-12-26 13:43:36,244 [    INFO] [55/215] sub-LG499/sub-LG499_ses-20250321_obj-1u9xc60_ophys.nwb: 5 issues
+2026-12-26 13:43:44,150 [    INFO] [56/215] sub-LG499/sub-LG499_ses-20250321_obj-1hy0b6l_ophys.nwb: 5 issues
+2026-12-26 13:43:51,994 [    INFO] [57/215] sub-LG499/sub-LG499_ses-20250321_obj-1eqq67a_ophys.nwb: 5 issues
+2026-12-26 13:43:59,899 [    INFO] [58/215] sub-LG499/sub-LG499_ses-20251214_obj-1a1fvhr_ophys.nwb: 5 issues
+2026-12-26 13:44:08,069 [    INFO] [59/215] sub-LG499/sub-LG499_ses-20251214_obj-1mn5szc_ophys.nwb: 5 issues
+2026-12-26 13:44:17,051 [    INFO] [60/215] sub-LG499/sub-LG499_ses-20250321_obj-yesk3k_ophys.nwb: 5 issues
+2026-12-26 13:44:24,841 [    INFO] [61/215] sub-LG499/sub-LG499_ses-20251214_obj-z7jsxo_ophys.nwb: 5 issues
+2026-12-26 13:44:24,895 [    INFO] [62/215] sourcedata/Summarized_puncta_data_nd2_read_added_puncta.xlsx: OK
+2026-12-26 13:44:24,950 [    INFO] [63/215] sourcedata/Summarized_puncta_data_nd2_read.xlsx: OK
+2026-12-26 13:44:25,007 [    INFO] [64/215] sourcedata/file_organization.xlsx: OK
+2026-12-26 13:44:41,901 [    INFO] [65/215] sub-LG389/sub-LG389_ses-20230905_icephys.nwb: 1 issue
+2026-12-26 13:44:46,897 [    INFO] [66/215] sub-LG285/sub-LG285_ses-20230104_icephys.nwb: 1 issue
+2026-12-26 13:44:54,760 [    INFO] [67/215] sub-LG665/sub-LG665_ses-20251203_obj-m44rp9_ophys.nwb: 6 issues
+2026-12-26 13:45:02,096 [    INFO] [68/215] sub-LG665/sub-LG665_ses-20251203_obj-ktrw4t_ophys.nwb: 6 issues
+2026-12-26 13:45:09,021 [    INFO] [69/215] sub-LG665/sub-LG665_ses-20251203_obj-189847i_ophys.nwb: 6 issues
+2026-12-26 13:45:16,713 [    INFO] [70/215] sub-LG665/sub-LG665_ses-20251201_obj-ouecza_ophys.nwb: 6 issues
+2026-12-26 13:45:24,758 [    INFO] [71/215] sub-LG665/sub-LG665_ses-20251203_obj-1os1x9a_ophys.nwb: 6 issues
+2026-12-26 13:45:31,572 [    INFO] [72/215] sub-LG665/sub-LG665_ses-20251201_obj-6on62c_ophys.nwb: 6 issues
+2026-12-26 13:45:39,729 [    INFO] [73/215] sub-LG665/sub-LG665_ses-20251201_obj-1022g99_ophys.nwb: 6 issues
+2026-12-26 13:45:47,031 [    INFO] [74/215] sub-LG665/sub-LG665_ses-20251201_obj-vay2nz_ophys.nwb: 6 issues
+2026-12-26 13:45:54,140 [    INFO] [75/215] sub-LG665/sub-LG665_ses-20251203_obj-fqda66_ophys.nwb: 6 issues
+2026-12-26 13:46:01,159 [    INFO] [76/215] sub-LG665/sub-LG665_ses-20251201_obj-2br0x5_ophys.nwb: 6 issues
+2026-12-26 13:46:11,991 [    INFO] [77/215] sub-LG634/sub-LG634_ses-20251001_icephys.nwb: 1 issue
+2026-12-26 13:46:19,433 [    INFO] [78/215] sub-LG396/sub-LG396_ses-20230826_icephys.nwb: 1 issue
+2026-12-26 13:46:28,264 [    INFO] [79/215] sub-LG615/sub-LG615_ses-20250916_obj-pdhj2s_ophys.nwb: 5 issues
+2026-12-26 13:46:36,303 [    INFO] [80/215] sub-LG615/sub-LG615_ses-20250921_obj-197ft3u_ophys.nwb: 5 issues
+2026-12-26 13:46:43,974 [    INFO] [81/215] sub-LG615/sub-LG615_ses-20250916_obj-181ntft_ophys.nwb: 5 issues
+2026-12-26 13:46:51,861 [    INFO] [82/215] sub-LG615/sub-LG615_ses-20250916_obj-mkxkjn_ophys.nwb: 5 issues
+2026-12-26 13:47:01,032 [    INFO] [83/215] sub-LG615/sub-LG615_ses-20250921_obj-tlupar_ophys.nwb: 5 issues
+2026-12-26 13:47:10,351 [    INFO] [84/215] sub-LG615/sub-LG615_ses-20250921_obj-21gju4_ophys.nwb: 5 issues
+2026-12-26 13:47:18,439 [    INFO] [85/215] sub-LG615/sub-LG615_ses-20250916_obj-17f90n4_ophys.nwb: 5 issues
+2026-12-26 13:47:26,338 [    INFO] [86/215] sub-LG615/sub-LG615_ses-20250921_obj-109fbkn_ophys.nwb: 5 issues
+2026-12-26 13:47:34,819 [    INFO] [87/215] sub-LG615/sub-LG615_ses-20250916_obj-1ftia4q_ophys.nwb: 5 issues
+2026-12-26 13:47:42,800 [    INFO] [88/215] sub-LG615/sub-LG615_ses-20250921_obj-19310m2_ophys.nwb: 5 issues
+2026-12-26 13:47:46,822 [    INFO] [89/215] sub-LG316/sub-LG316_ses-20230407_icephys.nwb: 1 issue
+2026-12-26 13:47:57,857 [    INFO] [90/215] sub-LG589/sub-LG589_ses-20250715_icephys.nwb: 1 issue
+2026-12-26 13:48:03,889 [    INFO] [91/215] sub-LG284/sub-LG284_ses-20230117_icephys.nwb: 1 issue
+2026-12-26 13:48:08,854 [    INFO] [92/215] sub-LG363/sub-LG363_ses-20230617_icephys.nwb: 1 issue
+2026-12-26 13:48:12,596 [    INFO] [93/215] sub-LG318/sub-LG318_ses-20230209_icephys.nwb: 1 issue
+2026-12-26 13:48:26,403 [    INFO] [94/215] sub-LG626/sub-LG626_ses-20250910_icephys.nwb: 1 issue
+2026-12-26 13:48:29,581 [    INFO] [95/215] sub-LG283/sub-LG283_ses-20230125_icephys.nwb: 1 issue
+2026-12-26 13:48:37,874 [    INFO] [96/215] sub-LG662/sub-LG662_ses-20251209_obj-t6x3qt_ophys.nwb: 5 issues
+2026-12-26 13:48:46,749 [    INFO] [97/215] sub-LG662/sub-LG662_ses-20251208_obj-a25db5_ophys.nwb: 5 issues
+2026-12-26 13:48:55,007 [    INFO] [98/215] sub-LG662/sub-LG662_ses-20251208_obj-16kqlap_ophys.nwb: 5 issues
+2026-12-26 13:49:03,096 [    INFO] [99/215] sub-LG662/sub-LG662_ses-20251209_obj-ltgm6i_ophys.nwb: 5 issues
+2026-12-26 13:49:11,071 [    INFO] [100/215] sub-LG662/sub-LG662_ses-20251209_obj-1d54wue_ophys.nwb: 5 issues
+2026-12-26 13:49:19,459 [    INFO] [101/215] sub-LG662/sub-LG662_ses-20251208_obj-m8p2kf_ophys.nwb: 5 issues
+2026-12-26 13:49:28,182 [    INFO] [102/215] sub-LG662/sub-LG662_ses-20251209_obj-29bj28_ophys.nwb: 5 issues
+2026-12-26 13:49:36,590 [    INFO] [103/215] sub-LG662/sub-LG662_ses-20251208_obj-bshscx_ophys.nwb: 5 issues
+2026-12-26 13:49:44,433 [    INFO] [104/215] sub-LG662/sub-LG662_ses-20251209_obj-ctyz59_ophys.nwb: 5 issues
+2026-12-26 13:49:52,592 [    INFO] [105/215] sub-LG662/sub-LG662_ses-20251208_obj-h6au38_ophys.nwb: 5 issues
+2026-12-26 13:49:55,892 [    INFO] [106/215] sub-LG367/sub-LG367_ses-20230616_icephys.nwb: 1 issue
+2026-12-26 13:50:03,179 [    INFO] [107/215] sub-LG449/sub-LG449_ses-20250331_obj-39c2ik_ophys.nwb: 6 issues
+2026-12-26 13:50:11,852 [    INFO] [108/215] sub-LG449/sub-LG449_ses-20250331_obj-1c5gmg_ophys.nwb: 6 issues
+2026-12-26 13:50:19,490 [    INFO] [109/215] sub-LG449/sub-LG449_ses-20250331_obj-85d51p_ophys.nwb: 6 issues
+2026-12-26 13:50:26,879 [    INFO] [110/215] sub-LG449/sub-LG449_ses-20250331_obj-1stdebr_ophys.nwb: 6 issues
+2026-12-26 13:50:35,383 [    INFO] [111/215] sub-LG449/sub-LG449_ses-20250331_obj-1bovsot_ophys.nwb: 6 issues
+2026-12-26 13:50:42,839 [    INFO] [112/215] sub-LG449/sub-LG449_ses-20250331_obj-mffy7s_ophys.nwb: 6 issues
+2026-12-26 13:50:50,626 [    INFO] [113/215] sub-LG449/sub-LG449_ses-20250331_obj-1aram1e_ophys.nwb: 6 issues
+2026-12-26 13:50:58,094 [    INFO] [114/215] sub-LG449/sub-LG449_ses-20250331_obj-ib2ccw_ophys.nwb: 6 issues
+2026-12-26 13:51:05,438 [    INFO] [115/215] sub-LG449/sub-LG449_ses-20250331_obj-19ehppz_ophys.nwb: 6 issues
+2026-12-26 13:51:13,040 [    INFO] [116/215] sub-LG449/sub-LG449_ses-20250331_obj-16zozt9_ophys.nwb: 6 issues
+2026-12-26 13:51:20,611 [    INFO] [117/215] sub-LG609/sub-LG609_ses-20250914_obj-1oeechx_ophys.nwb: 6 issues
+2026-12-26 13:51:27,849 [    INFO] [118/215] sub-LG609/sub-LG609_ses-20250909_obj-15o2ify_ophys.nwb: 6 issues
+2026-12-26 13:51:34,766 [    INFO] [119/215] sub-LG609/sub-LG609_ses-20250914_obj-1lp5m93_ophys.nwb: 6 issues
+2026-12-26 13:51:42,339 [    INFO] [120/215] sub-LG609/sub-LG609_ses-20250909_obj-8psbja_ophys.nwb: 6 issues
+2026-12-26 13:51:49,683 [    INFO] [121/215] sub-LG609/sub-LG609_ses-20250909_obj-uit2l2_ophys.nwb: 6 issues
+2026-12-26 13:51:56,703 [    INFO] [122/215] sub-LG609/sub-LG609_ses-20250914_obj-13ik52k_ophys.nwb: 6 issues
+2026-12-26 13:52:04,551 [    INFO] [123/215] sub-LG609/sub-LG609_ses-20250909_obj-17puu3i_ophys.nwb: 6 issues
+2026-12-26 13:52:12,116 [    INFO] [124/215] sub-LG609/sub-LG609_ses-20250914_obj-183du54_ophys.nwb: 6 issues
+2026-12-26 13:52:19,241 [    INFO] [125/215] sub-LG609/sub-LG609_ses-20250909_obj-1tb6cgq_ophys.nwb: 6 issues
+2026-12-26 13:52:26,773 [    INFO] [126/215] sub-LG609/sub-LG609_ses-20250914_obj-2ebdod_ophys.nwb: 6 issues
+2026-12-26 13:52:34,528 [    INFO] [127/215] sub-LG388/sub-LG388_ses-20230905_icephys.nwb: 1 issue
+2026-12-26 13:52:39,666 [    INFO] [128/215] sub-LG364/sub-LG364_ses-20230618_icephys.nwb: 1 issue
+2026-12-26 13:52:49,200 [    INFO] [129/215] sub-LG361/sub-LG361_ses-20230621_icephys.nwb: 1 issue
+2026-12-26 13:52:53,784 [    INFO] [130/215] sub-LG314/sub-LG314_ses-20230302_icephys.nwb: 1 issue
+2026-12-26 13:52:58,308 [    INFO] [131/215] sub-LG386/sub-LG386_ses-20230823_icephys.nwb: 1 issue
+2026-12-26 13:53:05,711 [    INFO] [132/215] sub-LG545/sub-LG545_ses-20250506_icephys.nwb: 1 issue
+2026-12-26 13:53:09,408 [    INFO] [133/215] sub-LG394/sub-LG394_ses-20230830_icephys.nwb: 1 issue
+2026-12-26 13:53:14,070 [    INFO] [134/215] sub-LG282/sub-LG282_ses-20221216_icephys.nwb: 1 issue
+2026-12-26 13:53:31,211 [    INFO] [135/215] sub-LG633/sub-LG633_ses-20250930_icephys.nwb: 1 issue
+2026-12-26 13:53:39,106 [    INFO] [136/215] sub-LG660/sub-LG660_ses-20251106_obj-ugz76f_ophys.nwb: 5 issues
+2026-12-26 13:53:47,171 [    INFO] [137/215] sub-LG660/sub-LG660_ses-20251023_obj-1b5qclc_ophys.nwb: 5 issues
+2026-12-26 13:53:55,416 [    INFO] [138/215] sub-LG660/sub-LG660_ses-20251106_obj-ry23x4_ophys.nwb: 5 issues
+2026-12-26 13:54:04,502 [    INFO] [139/215] sub-LG660/sub-LG660_ses-20251023_obj-ctmxno_ophys.nwb: 5 issues
+2026-12-26 13:54:12,839 [    INFO] [140/215] sub-LG660/sub-LG660_ses-20251023_obj-t18hpd_ophys.nwb: 5 issues
+2026-12-26 13:54:22,071 [    INFO] [141/215] sub-LG660/sub-LG660_ses-20251023_obj-tymfjt_ophys.nwb: 5 issues
+2026-12-26 13:54:30,325 [    INFO] [142/215] sub-LG660/sub-LG660_ses-20251106_obj-bn62m1_ophys.nwb: 5 issues
+2026-12-26 13:54:38,870 [    INFO] [143/215] sub-LG660/sub-LG660_ses-20251023_obj-1wmnmsc_ophys.nwb: 5 issues
+2026-12-26 13:54:48,259 [    INFO] [144/215] sub-LG660/sub-LG660_ses-20251106_obj-y03l7n_ophys.nwb: 5 issues
+2026-12-26 13:54:56,193 [    INFO] [145/215] sub-LG660/sub-LG660_ses-20251106_obj-324zab_ophys.nwb: 5 issues
+2026-12-26 13:55:09,765 [    INFO] [146/215] sub-LG637/sub-LG637_ses-20251007_icephys.nwb: 1 issue
+2026-12-26 13:55:21,687 [    INFO] [147/215] sub-LG387/sub-LG387_ses-20230906_icephys.nwb: 1 issue
+2026-12-26 13:55:36,625 [    INFO] [148/215] sub-LG628/sub-LG628_ses-20250917_icephys.nwb: 1 issue
+2026-12-26 13:55:56,226 [    INFO] [149/215] sub-LG593/sub-LG593_ses-20250821_icephys.nwb: 1 issue
+2026-12-26 13:56:14,703 [    INFO] [150/215] sub-LG595/sub-LG595_ses-20250819_icephys.nwb: 1 issue
+2026-12-26 13:56:18,904 [    INFO] [151/215] sub-LG395/sub-LG395_ses-20230825_icephys.nwb: 1 issue
+2026-12-26 13:56:27,222 [    INFO] [152/215] sub-LG447/sub-LG447_ses-20241030_obj-1sw7jfg_ophys.nwb: 5 issues
+2026-12-26 13:56:35,141 [    INFO] [153/215] sub-LG447/sub-LG447_ses-20251218_ophys.nwb: 5 issues
+2026-12-26 13:56:43,312 [    INFO] [154/215] sub-LG447/sub-LG447_ses-20241023_obj-12m7x49_ophys.nwb: 5 issues
+2026-12-26 13:56:52,163 [    INFO] [155/215] sub-LG447/sub-LG447_ses-20241023_obj-mec0ud_ophys.nwb: 5 issues
+2026-12-26 13:57:00,511 [    INFO] [156/215] sub-LG447/sub-LG447_ses-20241030_obj-fbn9c5_ophys.nwb: 5 issues
+2026-12-26 13:57:09,986 [    INFO] [157/215] sub-LG447/sub-LG447_ses-20241030_obj-1hvjy6v_ophys.nwb: 5 issues
+2026-12-26 13:57:18,431 [    INFO] [158/215] sub-LG447/sub-LG447_ses-20241030_obj-18cribh_ophys.nwb: 5 issues
+2026-12-26 13:57:26,584 [    INFO] [159/215] sub-LG447/sub-LG447_ses-20241023_obj-coi376_ophys.nwb: 5 issues
+2026-12-26 13:57:34,685 [    INFO] [160/215] sub-LG447/sub-LG447_ses-20241023_obj-zedo1h_ophys.nwb: 5 issues
+2026-12-26 13:57:42,937 [    INFO] [161/215] sub-LG447/sub-LG447_ses-20241030_obj-kfedo8_ophys.nwb: 5 issues
+2026-12-26 13:57:57,247 [    INFO] [162/215] sub-LG543/sub-LG543_ses-20250509_icephys.nwb: 1 issue
+2026-12-26 13:58:01,115 [    INFO] [163/215] sub-LG390/sub-LG390_ses-20230906_icephys.nwb: 1 issue
+2026-12-26 13:58:03,115 [    INFO] [164/215] sub-LG317/sub-LG317_ses-20230426_icephys.nwb: 1 issue
+2026-12-26 13:58:12,147 [    INFO] [165/215] sub-LG591/sub-LG591_ses-20250806_icephys.nwb: 1 issue
+2026-12-26 13:58:18,945 [    INFO] [166/215] sub-LG315/sub-LG315_ses-20230307_icephys.nwb: 1 issue
+2026-12-26 13:58:24,577 [    INFO] [167/215] sub-LG366/sub-LG366_ses-20230614_icephys.nwb: 1 issue
+2026-12-26 13:58:32,424 [    INFO] [168/215] sub-LG549/sub-LG549_ses-20250613_obj-1a4u0hx_ophys.nwb: 6 issues
+2026-12-26 13:58:39,691 [    INFO] [169/215] sub-LG549/sub-LG549_ses-20250613_obj-1kp0hyw_ophys.nwb: 6 issues
+2026-12-26 13:58:46,934 [    INFO] [170/215] sub-LG549/sub-LG549_ses-20250604_obj-vcc9b2_ophys.nwb: 6 issues
+2026-12-26 13:58:54,196 [    INFO] [171/215] sub-LG549/sub-LG549_ses-20250604_obj-9ovpzo_ophys.nwb: 6 issues
+2026-12-26 13:59:01,341 [    INFO] [172/215] sub-LG549/sub-LG549_ses-20250604_obj-1ekwo3z_ophys.nwb: 6 issues
+2026-12-26 13:59:08,319 [    INFO] [173/215] sub-LG549/sub-LG549_ses-20250613_obj-1yz05sp_ophys.nwb: 6 issues
+2026-12-26 13:59:16,296 [    INFO] [174/215] sub-LG549/sub-LG549_ses-20250604_obj-h519ka_ophys.nwb: 6 issues
+2026-12-26 13:59:23,862 [    INFO] [175/215] sub-LG549/sub-LG549_ses-20250613_obj-4p7v9d_ophys.nwb: 6 issues
+2026-12-26 13:59:31,473 [    INFO] [176/215] sub-LG549/sub-LG549_ses-20250613_obj-zi1xlt_ophys.nwb: 6 issues
+2026-12-26 13:59:38,028 [    INFO] [177/215] sub-LG549/sub-LG549_ses-20250604_obj-1y3gmvp_ophys.nwb: 6 issues
+2026-12-26 13:59:45,782 [    INFO] [178/215] sub-LG385/sub-LG385_ses-20230823_icephys.nwb: 1 issue
+2026-12-26 14:00:02,123 [    INFO] [179/215] sub-LG594/sub-LG594_ses-20250827_icephys.nwb: 1 issue
+2026-12-26 14:00:16,125 [    INFO] [180/215] sub-LG588/sub-LG588_ses-20250805_icephys.nwb: 1 issue
+2026-12-26 14:00:19,860 [    INFO] [181/215] sub-LG627/sub-LG627_ses-20250911_icephys.nwb: 1 issue
+2026-12-26 14:00:27,385 [    INFO] [182/215] sub-LG320/sub-LG320_ses-20230221_icephys.nwb: 1 issue
+2026-12-26 14:00:33,662 [    INFO] [183/215] sub-LG391/sub-LG391_ses-20230906_icephys.nwb: 1 issue
+2026-12-26 14:00:40,919 [    INFO] [184/215] sub-LG365/sub-LG365_ses-20230618_icephys.nwb: 1 issue
+2026-12-26 14:00:48,386 [    INFO] [185/215] sub-LG673/sub-LG673_ses-20251212_obj-3vga2r_ophys.nwb: 5 issues
+2026-12-26 14:00:56,454 [    INFO] [186/215] sub-LG673/sub-LG673_ses-20251211_obj-auj1yg_ophys.nwb: 5 issues
+2026-12-26 14:01:04,598 [    INFO] [187/215] sub-LG673/sub-LG673_ses-20251211_obj-4nm3ab_ophys.nwb: 5 issues
+2026-12-26 14:01:12,875 [    INFO] [188/215] sub-LG673/sub-LG673_ses-20251211_obj-l20nnf_ophys.nwb: 5 issues
+2026-12-26 14:01:20,990 [    INFO] [189/215] sub-LG673/sub-LG673_ses-20251211_obj-11hdc9x_ophys.nwb: 5 issues
+2026-12-26 14:01:29,292 [    INFO] [190/215] sub-LG673/sub-LG673_ses-20251211_obj-1emi1ad_ophys.nwb: 5 issues
+2026-12-26 14:01:37,293 [    INFO] [191/215] sub-LG673/sub-LG673_ses-20251212_obj-2qcab9_ophys.nwb: 5 issues
+2026-12-26 14:01:45,402 [    INFO] [192/215] sub-LG673/sub-LG673_ses-20251212_obj-1ccg1yq_ophys.nwb: 5 issues
+2026-12-26 14:01:53,268 [    INFO] [193/215] sub-LG673/sub-LG673_ses-20251212_obj-1hj3bsw_ophys.nwb: 5 issues
+2026-12-26 14:02:01,384 [    INFO] [194/215] sub-LG673/sub-LG673_ses-20251212_obj-1lwt5ll_ophys.nwb: 5 issues
+2026-12-26 14:02:08,932 [    INFO] [195/215] sub-LG448/sub-LG448_ses-20250329_obj-9hwlsk_ophys.nwb: 6 issues
+2026-12-26 14:02:16,581 [    INFO] [196/215] sub-LG448/sub-LG448_ses-20250329_obj-w48lgs_ophys.nwb: 6 issues
+2026-12-26 14:02:24,661 [    INFO] [197/215] sub-LG448/sub-LG448_ses-20250329_obj-1bcehje_ophys.nwb: 6 issues
+2026-12-26 14:02:31,911 [    INFO] [198/215] sub-LG448/sub-LG448_ses-20250329_obj-1xge57w_ophys.nwb: 6 issues
+2026-12-26 14:02:39,362 [    INFO] [199/215] sub-LG448/sub-LG448_ses-20250329_obj-1qmzpgp_ophys.nwb: 6 issues
+2026-12-26 14:02:46,756 [    INFO] [200/215] sub-LG448/sub-LG448_ses-20250329_obj-1bvpeb7_ophys.nwb: 6 issues
+2026-12-26 14:02:54,207 [    INFO] [201/215] sub-LG448/sub-LG448_ses-20250329_obj-102nmhw_ophys.nwb: 6 issues
+2026-12-26 14:03:00,990 [    INFO] [202/215] sub-LG448/sub-LG448_ses-20250329_obj-1j7cbmv_ophys.nwb: 5 issues
+2026-12-26 14:03:08,444 [    INFO] [203/215] sub-LG448/sub-LG448_ses-20250329_obj-1ob61tq_ophys.nwb: 6 issues
+2026-12-26 14:03:16,072 [    INFO] [204/215] sub-LG448/sub-LG448_ses-20250329_obj-19u6vpi_ophys.nwb: 6 issues
+2026-12-26 14:03:24,150 [    INFO] [205/215] sub-LG613/sub-LG613_ses-20250830_obj-1fva3qm_ophys.nwb: 6 issues
+2026-12-26 14:03:31,633 [    INFO] [206/215] sub-LG613/sub-LG613_ses-20250830_obj-11jcsmk_ophys.nwb: 6 issues
+2026-12-26 14:03:38,938 [    INFO] [207/215] sub-LG613/sub-LG613_ses-20250822_obj-nb1ukw_ophys.nwb: 6 issues
+2026-12-26 14:03:46,220 [    INFO] [208/215] sub-LG613/sub-LG613_ses-20250822_obj-1jl4bz0_ophys.nwb: 6 issues
+2026-12-26 14:03:53,722 [    INFO] [209/215] sub-LG613/sub-LG613_ses-20250830_obj-m6o374_ophys.nwb: 6 issues
+2026-12-26 14:04:01,179 [    INFO] [210/215] sub-LG613/sub-LG613_ses-20250822_obj-6dger4_ophys.nwb: 6 issues
+2026-12-26 14:04:08,478 [    INFO] [211/215] sub-LG613/sub-LG613_ses-20250822_obj-1iw8yhe_ophys.nwb: 6 issues
+2026-12-26 14:04:15,898 [    INFO] [212/215] sub-LG613/sub-LG613_ses-20250830_obj-16jc88e_ophys.nwb: 6 issues
+2026-12-26 14:04:23,543 [    INFO] [213/215] sub-LG613/sub-LG613_ses-20250830_obj-1q60ji2_ophys.nwb: 5 issues
+2026-12-26 14:04:30,502 [    INFO] [214/215] sub-LG613/sub-LG613_ses-20250822_obj-3a3vq3_ophys.nwb: 6 issues
+2026-12-26 14:04:41,039 [    INFO] [215/215] sub-LG398/sub-LG398_ses-20230827_icephys.nwb: 1 issue
+2026-12-26 14:04:41,054 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1158
+By severity:
+  ERROR: 215
+  WARNING: 718
+  HINT: 10
+  INFO: 215
+By validator:
+  nwbinspector: 718
+  bids-validator-deno: 224
+  dandi: 216
+By standard:
+  N/A: 718
+  BIDS: 224
+  DANDI-LAYOUT: 216
+2026-12-26 14:04:41,054 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-13.36.43Z-3773.log
+2026-12-26 14:04:41,778 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.26-14.04.41Z-41435.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
